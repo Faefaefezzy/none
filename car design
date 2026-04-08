@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Car Design Portal</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background: #0f0f0f; color: white; text-align: center; padding: 50px; }
+        .container { max-width: 600px; margin: auto; background: #1e1e1e; padding: 30px; border-radius: 20px; border: 1px solid #333; }
+        h1 { color: #0084ff; margin-bottom: 30px; }
+        .game-link { 
+            display: block; padding: 15px; margin: 10px 0; 
+            background: #2a2a2a; color: #00ff00; text-decoration: none; 
+            border-radius: 10px; font-weight: bold; transition: 0.3s;
+            border: 1px solid transparent;
+        }
+        .game-link:hover { background: #333; border-color: #0084ff; transform: scale(1.02); }
+        .desc { font-size: 12px; color: #888; margin-bottom: 15px; display: block; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Car Design Hub</h1>
+        
+        <span class="desc">The #1 Realistic Visual Tuner</span>
+        <a href="https://www.3dtuning.com/en-US/" target="_blank" class="game-link">Launch 3D Tuning (Official)</a>
+
+        <span class="desc">Good for stance and wheel fitment</span>
+        <a href="https://racer8r.itch.io/stancemaker" target="_blank" class="game-link">Stance Maker (Web Version)</a>
+
+        <span class="desc">Try this if the main site is blocked</span>
+        <a href="https://github.com/topics/3dtuning" target="_blank" class="game-link">Search GitHub Mirrors</a>
+
+        <span class="desc">Physics based tuning and driving</span>
+        <a href="https://webgliv.com/game/drift-hunters" target="_blank" class="game-link">Drift Hunters Unblocked</a>
+    </div>
+
+</body>
+</html>
